@@ -9,18 +9,18 @@ title: Research
 <summary><strong>Overview</strong></summary>
 
 <br>
-How can gender participation in security and governance reduce gender insecurity? This question guides my dissertation, constructed as a series of three papers. Across Latin America, there have been substantial institutional innovations to address the chronic violence women face. While the "feminization" of male-dominated spaces has been built around the notion that female representation in security forces and in political leadership would lead to significant changes to women's lives, gender insecurity and gender-based violence rates are still increasing. My first project asks: Under what conditions does state repression fluctuate given the gender composition of police forces? My second asks: How do non-state forms of governance produce different conditions of insecurity for women? The third is focused on empirically testing how women's empowerment in governance helps to curb gender-based violence
+How can gender participation in security and governance reduce gender insecurity? This question guides my dissertation, constructed as a series of three papers. Across Latin America, there have been substantial institutional innovations to address the chronic violence women face. While the "feminization" of male-dominated spaces has been built around the notion that female empowerment in political institutions would lead to significant changes to women's lives, gender insecurity and gender-based violence rates are still increasing. My first project asks: Under what conditions does state repression fluctuate given the gender composition of police forces? My second asks: How do non-state forms of governance produce different conditions of insecurity for women? The third is focused on empirically testing how women's empowerment in governance helps to curb gender-based violence
 </details>
 
 ---
 
 ## Working Papers
 
-### The Impact of Gender Empowerment on Gender Violence 
+### The Impact of Gender Empowerment on Femicide in Mexico
 
-Rojas, Debanhi and Brysk, Alison (2026)
+Brysk, Alison and Rojas, Debanhi (2026)
 
-### Can Indigenous Political Autonomy Impact Gender-Based Violence? Evidence from Mexico
+### Decentralized Governance and Women's Security
 
 Rojas, Debanhi
 <details>
@@ -28,23 +28,7 @@ Rojas, Debanhi
 
 <br>
 
-How do non-state forms of governance produce different conditions of insecurity for women? Although
-evidence suggests that traditional governance can outperform formal institutions in resisting crime and
-delivering public goods (Magaloni et al., 2019; Magaloni et al., 2021), little is known about how variation
-within traditional governance shapes these outcomes. Consequently, this project examines the hetero-
-geneity of indigenous communities with traditional governance by testing whether the strength of their
-gender norms experience higher rates of femicide in Oaxaca, Mexico. Using data from the Catálogo Na-
-cional de Pueblos y Comunidades Indígenas y Afromexicanas (CANAPIA 2026), this project argues that
-formal legal recognition of self-governance reduces femicide rates compared to party-governed localities,
-but that this protective effect is not uniform across all traditional governance communities. I test this
-argument through two steps. First, I use a geographic regression discontinuity design along a boundary
-between localities that hold formal legal recognition of the right to self-governance and those that do
-not, a distinction conferred by Oaxaca’s 1995 constitutional reform, to estimate the average effect of
-indigenous governance on femicide rates. Second, I examine heterogeneous treatment effects by testing
-whether this effect is conditioned by the degree to which women are incorporated into community po-
-litical structures. I argue that these systems are not uniformly effective in providing security to women
-and that institutions capable of deterring crime can simultaneously reproduce the gendered exclusions
-that enable femicide.
+What is the effect of traditional governance on violence against women? Although existing evidence suggests that indigenous political institutions are associated with promoting good governance and better provision of public goods in countries like South Africa and Mexico (Díaz-Cayeros et al. 2014; Matsiliza 2024), we know little about how variation within traditional institutions shapes these and other development outcomes. Consequently, this project examines heterogeneity across indigenous localities by identifying variation in the organization and implementation of local political authority. Using data from the Catálogo Nacional de Pueblos y Comunidades Indígenas y Afromexicanas (INPI, 2026), this project argues that traditional governance can shape lethal violence against women through conflict resolution and community security. Specifically, I hypothesize that traditional governance can facilitate early intervention and improve coordination with legal institutions when their institutional arrangement focuses on addressing complaints, having a community police, and maintaining public order. I test this argument in two steps. First, I use a geographic regression discontinuity design along a boundary between localities that are self-governed from those governed through political parties, to estimate the local average treatment effect of traditional governance on rates of lethal violence against women. Second, I examine whether the estimated effect differs across institutional characteristics. The broader aim of the project is to understand under what conditions traditional governance improves women’s security, and when exclusion and institutional arrangements limit those protections. 
 
 </details>
 
